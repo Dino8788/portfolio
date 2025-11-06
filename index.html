@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO, 자기소개서</title>
+
+    <!-- ✅ 파비콘 -->
+    <link rel="shortcut icon" href="./assets/images/favicon/favicon_ico.png" type="image/x-icon" />
+
+    <!-- ✅ CSS -->
+    <link rel="stylesheet" href="./assets/css/layout.css" />
+    <link rel="stylesheet" href="./assets/css/main.css" />
+
+    <!-- ✅ jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+    <!-- ✅ Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- ✅ GSAP + ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- ✅ Lenis -->
+    <script src="https://unpkg.com/lenis@1.3.8/dist/lenis.min.js"></script>
+
+    <!-- ✅ Three.js  -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/loaders/GLTFLoader.js"></script>
+
+    <!-- ✅ SplitType -->
+    <script src="https://unpkg.com/split-type"></script>
+
+    <!-- ✅ main.js -->
+    <script src="./assets/js/main.js" defer></script>
+
+
+<body>
+
+    <div id="wrap">
+
+        <!-- 배경 noise -->
+        <div class="bg">
+            <span class="blind">노이즈효과 배경</span>
+        </div>
+
+        <!-- 인트로 -->
+        <div class="intro">
+            <span class="blind">인트로 영역</span>
+            <div class="intro-area">
+                <p class="intro-desc desc-01">LOADING</p>
+                <p class="intro-desc desc-02">PORTFOLIO</p>
+            </div>
+        </div>
+
+        <!-- 비주얼 영역 -->
+        <div class="visual">
+            <span class="blind">비주얼 영역</span>
+            <div class="visual-area">
+                <div class="visual-inner">
+                    <div class="visual-content">
+                        <div class="visual-wrap txt-01">
+                            <p class="desc">STILL HUMAN</p>
+                            <span class="video video-01">
+                                <video class="rm-title__media c-media" autoplay="" playsinline="" loop="" muted=""
+                                    data-sampler="planeTexture" crossorigin="anonymous" src="./assets/video/video.mp4">
+                                </video>
+                            </span>
+                            <p class="desc">IN</p>
+                        </div>
+
+                        <div class="visual-wrap txt-02">
+                            <span class="video video-02">
+                                <video class="rm-title__media c-media" autoplay="" playsinline="" loop="" muted=""
+                                    data-sampler="planeTexture" crossorigin="anonymous" src="./assets/video/video.mp4">
+                                </video>
+                            </span>
+                            <p class="desc">THE AGE OF AI.</p>
+                        </div>
+                        <div class="desc-wrap">
+                            <div class="desc">
+                                I approach design and development with curiosity and care, trying to bridge creativity
+                                with structure in everything I make.
+                                Each project teaches me something new — about design, about code, and about people.
+                                My goal is to build digital experiences that feel honest and intuitive, where every
+                                detail has purpose and every interaction feels effortless.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- #header 영역 -->
+        <header id="header">
+            <div class="header-inner">
+                <div class="inner-flex">
+                    <h1 class="logo-area">
+                        <a href="https://dino8788.github.io/portfolio/" class="link-logo">
+                            <p class="logo-desc">
+                                Design Becomes <br class="m-vis">Experience<br class="pc-vis">
+                                Through Code.
+                            </p>
+                        </a>
+                    </h1>
+                    <div class="menu-area">
+                        <a href="#" class="btn-menu" role="button">
+                            <span class="blind">메뉴아이콘</span>
+                            <img src="./assets/images/icon/arrow-external-white-left.svg" alt="화살표아이콘">
+                            <span class="txt menu">Menu</span>
+                            <span class="txt close">Close</span>
+                        </a>
+                    </div>
+
+                    <!-- nav-area -->
+                    <nav class="nav-area">
+
+                        <div class="nav-wrap">
+
+                            <!-- nav-box -->
+                            <div class="nav-box">
+                                <ul class="nav-list">
+                                    <li class="nav-item">
+                                        <a href="" class="link-nav">
+                                            <svg class="icon-arrow" xmlns="http://www.w3.org/2000/svg"
+                                                viewBox="0 0 600 374">
+                                                <path
+                                                    d="M0,163.72h478.44c8.29,1.1,17.64,3.54,23.94,5.27,1.29.41,2.42.48,3.39.17.85-.27,1.98-.97,2.55-2.74l.07-.24.17-1.25c0-1.33-.63-3.12-3.64-4.08-4.68-1.5-13.39-4.29-19.3-8.1-17.71-11.44-86.22-74.57-124.09-124.96L398.85,0c57.44,76.77,126.95,133.8,201.15,165.06v43.88c-74.2,31.25-143.71,88.29-201.15,165.06l-37.31-27.77c37.87-50.39,106.38-113.53,124.09-124.97,5.88-3.8,14.6-6.6,19.28-8.1,3.04-.98,3.66-2.76,3.66-4.09v-.25l-.25-1.24c-.57-1.78-1.7-2.48-2.55-2.74-.97-.31-2.11-.25-3.46.18-6.22,1.71-15.55,4.15-24.09,5.27H0v-46.57Z" />
+                                            </svg>
+
+                                            <strong class="title-nav">Home</strong>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item work">
+                                        <a href="#work" class="link-nav">
+                                            <span class="icon-arrow">
+                                                <img src="./assets/images/icon/arrow-right-white.svg" alt="화살표 이미지">
+                                            </span>
+                                            <strong class="title-nav">Work</strong>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="https://velog.io/@dino8888/posts" class="link-nav" target="_blank">
+                                            <span class="icon-arrow">
+                                                <img src="./assets/images/icon/arrow-right-white.svg" alt="화살표 이미지">
+                                            </span>
+                                            <strong class="title-nav">Blog</strong>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item contact">
+                                        <a href="#footer" class="link-nav">
+                                            <span class="icon-arrow">
+                                                <img src="./assets/images/icon/arrow-right-white.svg" alt="화살표 이미지">
+                                            </span>
+                                            <strong class="title-nav">Contact</strong>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- info-box -->
+                            <div class="info-box">
+
+                                <div class="sns">
+                                    <a href="" class="link-sns">
+                                        <em class="title-sns">Behance</em>
+                                    </a>
+
+                                    <a href="" class="link-sns">
+                                        <em class="title-sns">Nonofolio</em>
+                                    </a>
+                                </div>
+
+                                <div class="info">
+                                    <a class="link-tel" href="tel:+821052922583">
+                                        <span>+82 010 5292 2583</span>
+                                    </a>
+                                    <a class="link-email" href="mailto:tpdlf8888@gmail.com">
+                                        <span>tpdlf8888@gmail.com</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="thumb-wrap">
+                            <video class="rm-title__media c-media" autoplay="" playsinline="" loop="" muted=""
+                                data-sampler="planeTexture" crossorigin="anonymous" src="./assets/video/video.mp4">
+                            </video>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <!-- #main 영역 -->
+        <main id="main">
+
+            <!-- .sc-work -->
+            <section class="sc-work" id="work">
+                <h2 class="blind">포트폴리오 작업</h2>
+                <div class="main-inner">
+                    <div class="work-area">
+                        <ul class="work-list">
+
+                            <!-- 1️⃣ BLOCKCHAIN (video) -->
+
+                            <li class="work-item">
+                                <a href="https://dino8788.github.io/blockchain/" target="_blank" class="link-work">
+                                    <div class="thumb-wrap">
+                                        <video src="./assets/images/main/sc-work/work_video_pc.mp4" loop autoplay
+                                            playsinline muted></video>
+                                    </div>
+                                </a>
+                                <div class="desc-wrap">
+                                    <div class="desc-box">
+                                        <strong class="title-work">BLOCKCHAIN</strong>
+                                        <p class="title-desc">Responsive Website</p>
+                                    </div>
+                                    <a href="https://velog.io/@dino8888/blockchain" target="_blank"
+                                        class="link-velog">VELOG</a>
+                                </div>
+                            </li>
+
+                            <!-- 2️⃣ NAVER -->
+                            <li class="work-item">
+                                <a href="https://dino8788.github.io/naver/" target="_blank" class="link-work">
+                                    <div class="thumb-wrap">
+                                        <img src="./assets/images/main/sc-work/naver_pc.png" alt="네이버">
+                                    </div>
+                                </a>
+                                <div class="desc-wrap">
+                                    <div class="desc-box">
+                                        <strong class="title-work">NAVER</strong>
+                                        <p class="title-desc">Adaptive Website</p>
+                                    </div>
+                                    <a href="https://velog.io/@dino8888/naver" target="_blank"
+                                        class="link-velog">VELOG</a>
+                                </div>
+                            </li>
+
+                            <!-- 3️⃣ ANDAR -->
+
+                            <li class="work-item">
+                                <a href="https://dino8788.github.io/andar/" target="_blank" class="link-work">
+                                    <div class="thumb-wrap">
+                                        <img src="./assets/images/main/sc-work/andar_pc_02.jpg" alt="안다르">
+                                    </div>
+                                </a>
+                                <div class="desc-wrap">
+                                    <div class="desc-box">
+                                        <strong class="title-work">ANDAR</strong>
+                                        <p class="title-desc">Mobile Website</p>
+                                    </div>
+                                    <a href="https://velog.io/@dino8888/andar" target="_blank"
+                                        class="link-velog">VELOG</a>
+                                </div>
+                            </li>
+
+                            <!-- 4️⃣ SEOUL CITYHALL -->
+                            <li class="work-item">
+                                <a href="https://dino8788.github.io/cityhall/" target="_blank" class="link-work">
+                                    <div class="thumb-wrap">
+                                        <img src="./assets/images/main/sc-work/seoulcity_pc.png" alt="서울시청">
+                                    </div>
+                                </a>
+                                <div class="desc-wrap">
+                                    <div class="desc-box">
+                                        <strong class="title-work">SEOUL CITY</strong>
+                                        <p class="title-desc">Adaptive Website</p>
+                                    </div>
+                                    <a href="https://velog.io/@dino8888/cityhall" target="_blank"
+                                        class="link-velog">VELOG</a>
+                                </div>
+                            </li>
+
+
+                            <!-- 5️⃣ WOOAHAN -->
+                            <li class="work-item">
+                                <a href="https://dino8788.github.io/wooahan/" target="_blank" class="link-work">
+                                    <div class="thumb-wrap">
+                                        <img src="./assets/images/main/sc-work/wooahan_pc.png" alt="우아한형제들">
+                                    </div>
+                                </a>
+                                <div class="desc-wrap">
+                                    <div class="desc-box">
+                                        <strong class="title-work">WOOAHAN</strong>
+                                        <p class="title-desc">Responsive Website</p>
+                                    </div>
+                                    <a href="https://velog.io/@dino8888/wooahan" target="_blank"
+                                        class="link-velog">VELOG</a>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- .sc-vision -->
+            <section class="sc-vision">
+                <h2 class="blind">포부 및 방향성</h2>
+                <div class="main-inner">
+                    <div class="vision-content">
+                        <div class="vision-area">
+                            <div class="title-wrap">
+                                <strong class="vision-title">
+                                    In the age of AI
+                                </strong>
+                            </div>
+                            <div class="vision-wrap">
+                                <p class="vision-desc">
+                                    빠르게 발전하는 <strong>AI 기술 속에서도</strong>, 웹의 본질은 여전히 사람이 이해하고 느끼는 흐름에 있다고 생각합니다.
+                                    저는 새로운 기술을 배우며, AI를 현명하게 활용해 디자인의 의도와 사용자 경험이 조화를 이루도록 고민합니다.
+                                    감각과 논리를 함께 이해하고, 변화 속에서도 사람의 시선이 머무는 웹을 구현하는 퍼블리셔로 성장하고 싶습니다.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- #footer 영역 -->
+        <footer id="footer">
+            <h2 class="blind">하단 푸터</h2>
+            <div class="footer-inner">
+                <div class="phrase-area">
+                    <ul class="phrase-list">
+                        <li class="phrase-item">
+                            <p class="phrase-desc">Contact Me</p>
+                            <span class="phrase-icon">
+                                <img src="./assets/images/icon/arrow-external-white-right.svg" alt="화살표아이콘">
+                            </span>
+                        </li>
+                        <li class="phrase-item">
+                            <p class="phrase-desc">Contact Me</p>
+                            <span class="phrase-icon">
+                                <img src="./assets/images/icon/arrow-external-white-right.svg" alt="화살표아이콘">
+                            </span>
+                        </li>
+                        <li class="phrase-item">
+                            <p class="phrase-desc">Contact Me</p>
+                            <span class="phrase-icon">
+                                <img src="./assets/images/icon/arrow-external-white-right.svg" alt="화살표아이콘">
+                            </span>
+                        </li>
+                        <li class="phrase-item">
+                            <p class="phrase-desc">Contact Me</p>
+                            <span class="phrase-icon">
+                                <img src="./assets/images/icon/arrow-external-white-right.svg" alt="화살표아이콘">
+                            </span>
+                        </li>
+                        <li class="phrase-item">
+                            <p class="phrase-desc">Contact Me</p>
+                            <span class="phrase-icon">
+                                <img src="./assets/images/icon/arrow-external-white-right.svg" alt="화살표아이콘">
+                            </span>
+                        </li>
+                        <li class="phrase-item">
+                            <p class="phrase-desc">Contact Me</p>
+                            <span class="phrase-icon">
+                                <img src="./assets/images/icon/arrow-external-white-right.svg" alt="화살표아이콘">
+                            </span>
+                        </li>
+                        <li class="phrase-item">
+                            <p class="phrase-desc">Contact Me</p>
+                            <span class="phrase-icon">
+                                <img src="./assets/images/icon/arrow-external-white-right.svg" alt="화살표아이콘">
+                            </span>
+                        </li>
+                        <li class="phrase-item">
+                            <p class="phrase-desc">Contact Me</p>
+                            <span class="phrase-icon">
+                                <img src="./assets/images/icon/arrow-external-white-right.svg" alt="화살표아이콘">
+                            </span>
+                        </li>
+                        <li class="phrase-item">
+                            <p class="phrase-desc">Contact Me</p>
+                            <span class="phrase-icon">
+                                <img src="./assets/images/icon/arrow-external-white-right.svg" alt="화살표아이콘">
+                            </span>
+                        </li>
+                        <li class="phrase-item">
+                            <p class="phrase-desc">Contact Me</p>
+                            <span class="phrase-icon">
+                                <img src="./assets/images/icon/arrow-external-white-right.svg" alt="화살표아이콘">
+                            </span>
+                        </li>
+                        <li class="phrase-item">
+                            <p class="phrase-desc">Contact Me</p>
+                            <span class="phrase-icon">
+                                <img src="./assets/images/icon/arrow-external-white-right.svg" alt="화살표아이콘">
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+                <address class="address-area">
+                    <div class="info-wrap">
+                        <a class="link-tel" href="tel:+821052922583">
+                            <span>+82 010 5292 2583</span>
+                        </a>
+                        <a class="link-email" href="mailto:tpdlf8888@gmail.com">
+                            <span>tpdlf8888@gmail.com</span>
+                        </a>
+                    </div>
+
+                    <div class="sns-wrap">
+
+                        <a href="" class="link-sns">
+                            <div class="link-content">
+                                <strong class="title-sns">Behance</strong>
+                                <span class="sns-icon">
+                                    <img src="./assets/images/icon/arrow-external-white-up-right.svg" alt="화살표 아이콘">
+                                </span>
+                            </div>
+                        </a>
+
+                        <a href="" class="link-sns">
+                            <div class="link-content">
+                                <strong class="title-sns">Notofolio</strong>
+                                <span class="sns-icon">
+                                    <img src="./assets/images/icon/arrow-external-white-up-right.svg" alt="화살표 아이콘">
+                                </span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="copyright-wrap">
+                        <small>© 2025 SEIL JUNG. All rights reserved.</small>
+                    </div>
+                </address>
+            </div>
+        </footer>
+
+
+    </div>
+</body>
+
+</html>
